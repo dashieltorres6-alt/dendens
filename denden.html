@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMLEX - Luxury Timepieces</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>✨ Complimentary Shipping & Returns Worldwide | 5-Year International Warranty</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>COMLEX</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#" class="search-btn"><i class="fas fa-search"></i></a>
+                <a href="#" class="cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-subtitle">Swiss Excellence Since 1925</span>
+            <h2 class="hero-title">Timeless Elegance,<br>Perfect Precision</h2>
+            <p class="hero-description">Discover the art of horology with COMLEX timepieces. Crafted with passion, designed for perfection.</p>
+            <div class="hero-buttons">
+                <a href="#collections" class="btn btn-primary">Explore Collection</a>
+                <a href="#about" class="btn btn-secondary">Our Heritage</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=600" alt="Luxury Watch">
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections">
+        <div class="section-header">
+            <span class="section-subtitle">Our Collections</span>
+            <h2 class="section-title">Masterpiece Collections</h2>
+        </div>
+        
+        <div class="collection-tabs">
+            <button class="tab-btn active" data-collection="all">All Timepieces</button>
+            <button class="tab-btn" data-collection="classic">Classic</button>
+            <button class="tab-btn" data-collection="sport">Sport</button>
+            <button class="tab-btn" data-collection="limited">Limited Edition</button>
+        </div>
+
+        <div class="products-grid" id="products-container">
+            <!-- Products will be loaded dynamically -->
+        </div>
+    </section>
+
+    <!-- Featured Product -->
+    <section class="featured-product">
+        <div class="featured-content">
+            <span class="featured-label">Featured Masterpiece</span>
+            <h2 class="featured-title">COMLEX Royal Chronograph</h2>
+            <p class="featured-description">A testament to Swiss craftsmanship, featuring our signature automatic movement, 18K gold case, and hand-stitched leather strap.</p>
+            <ul class="featured-specs">
+                <li><i class="fas fa-check"></i> Swiss Automatic Movement</li>
+                <li><i class="fas fa-check"></i> 42mm 18K Gold Case</li>
+                <li><i class="fas fa-check"></i> Sapphire Crystal</li>
+                <li><i class="fas fa-check"></i> 100m Water Resistance</li>
+                <li><i class="fas fa-check"></i> 5-Year Warranty</li>
+            </ul>
+            <div class="featured-price">
+                <span class="price">$24,500</span>
+                <span class="installment">or $2,041/month</span>
+            </div>
+            <a href="#" class="btn btn-primary">Discover More</a>
+        </div>
+        <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=600" alt="Featured Watch">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <span class="section-subtitle">Our Heritage</span>
+            <h2 class="section-title">A Legacy of Excellence</h2>
+            <p>Since 1925, COMLEX has been at the forefront of Swiss horology. Our master watchmakers combine traditional craftsmanship with innovative technology to create timepieces that transcend generations.</p>
+            <p>Each COMLEX timepiece is a masterpiece of engineering and art, requiring hundreds of hours of meticulous work to achieve perfection.</p>
+            <div class="about-stats">
+                <div class="stat">
+                    <span class="stat-number">98</span>
+                    <span class="stat-label">Years of Excellence</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Master Watchmakers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Countries Worldwide</span>
+                </div>
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1509941943102-10c232535736?w=600" alt="Watchmaker">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <span class="section-subtitle">Services</span>
+            <h2 class="section-title">Exceptional Care</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Complimentary Shipping</h3>
+                <p>Free insured shipping worldwide with signature required delivery.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tools"></i>
+                <h3>5-Year Warranty</h3>
+                <p>Comprehensive warranty covering all mechanical components.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-sync-alt"></i>
+                <h3>30-Day Returns</h3>
+                <p>Hassle-free returns policy for complete peace of mind.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-clock"></i>
+                <h3>Authenticity Guarantee</h3>
+                <p>Every timepiece is verified by our master watchmakers.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-subtitle">Get in Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p>Our concierge team is available 24/7 to assist you.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Headquarters</h4>
+                            <p>rue du Rhône 45, 1204 Geneva, Switzerland</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+41 22 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>concierge@comlex.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select required>
+                            <option value="">Select Subject</option>
+                            <option value="inquiry">Product Inquiry</option>
+                            <option value="service">After-Sales Service</option>
+                            <option value="partnership">Partnership</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>Stay Connected</h2>
+            <p>Subscribe to receive exclusive updates on new collections and special events.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>COMLEX</h2>
+                <p>Swiss Excellence Since 1925</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="#">Classic Collection</a></li>
+                        <li><a href="#">Sport Collection</a></li>
+                        <li><a href="#">Limited Editions</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Warranty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 COMLEX. All rights reserved. | Swiss Made</p>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Bag</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be loaded dynamically -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotal">$0</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-full">Proceed to Checkout</a>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
